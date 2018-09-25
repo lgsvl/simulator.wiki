@@ -1,4 +1,4 @@
-To try out quick demo of LG SVL Automotive Simulator follow these steps
+These are instructions to try out LG SVL Automotive Simulator without connecting it to any of self-driving car software stack.
 
 1. Download [Windows](https://media.githubusercontent.com/media/lgsvl/simulator/binaries/auto-simulator-win64-474.zip) or [Linux](https://media.githubusercontent.com/media/lgsvl/simulator/binaries/auto-simulator-linux64-474.zip) builds as zip file. Each zip file is pretty large - around 1.1GB. Currently only 64-bit Windows 10 and 64-bit Ubuntu 16.04 is supported. It is recommended to have Nvidia 1080 or similar GPU to get good performance.
 
